@@ -12,7 +12,7 @@ dependencies = [
     "uvicorn",
     "python-multipart",
     "Pillow",
-    "paddleocr==3.7.0",
+    "paddleocr==3.8.0",
     "paddlepaddle",
     "kokoro==0.9.4",
     "numpy",
