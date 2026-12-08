@@ -1,0 +1,23 @@
+name: Reader image
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Build locked image and run self-check
+        run: docker build --tag textbook-reader:ci .
+      - name: Convert a synthetic page to WAV
+        run: |
+          docker run --rm -i --cap-drop ALL --security-opt no-new-privileges \
+            --entrypoint python textbook-reader:ci - < scripts/model_smoke.py
