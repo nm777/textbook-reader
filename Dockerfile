@@ -1,9 +1,14 @@
 # syntax=docker/dockerfile:1
 
+FROM ghcr.io/astral-sh/uv:0.9.28@sha256:59240a65d6b57e6c507429b45f01b8f2c7c0bbeee0fb697c41a39c6a8e3a4cfb AS uv
+
 FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
+    UV_PROJECT_ENVIRONMENT=/opt/venv \
+    UV_LINK_MODE=copy \
+    PATH="/opt/venv/bin:$PATH" \
     PADDLE_DEVICE=cpu \
     PADDLE_PDX_CACHE_HOME=/home/reader/.cache/paddlex \
     HF_HOME=/home/reader/.cache/huggingface \
@@ -20,15 +25,11 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY pyproject.toml ./
-RUN --mount=type=cache,target=/root/.cache/pip \
-    python -c 'import tomllib; print("\n".join(tomllib.load(open("pyproject.toml", "rb"))["project"]["dependencies"]))' > /tmp/requirements.txt \
-    && python -m pip install \
-        --index-url https://download.pytorch.org/whl/cpu torch \
-    && python -m pip install -r /tmp/requirements.txt \
-    && rm /tmp/requirements.txt
-RUN --mount=type=cache,target=/root/.cache/pip \
-    python -m spacy download en_core_web_sm
+COPY pyproject.toml uv.lock ./
+RUN --mount=from=uv,source=/uv,target=/bin/uv \
+    --mount=type=cache,target=/root/.cache/uv \
+    uv sync --locked --only-group build --no-python-downloads \
+    && uv sync --locked --no-dev --group build --no-install-project --no-python-downloads --no-build-isolation
 RUN useradd --create-home --uid 10001 reader \
     && mkdir -p /home/reader/.cache /home/reader/recordings \
     && chown -R reader:reader /home/reader
