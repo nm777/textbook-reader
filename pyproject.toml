@@ -34,6 +34,11 @@ build = ["setuptools==78.1.0"]
 [tool.uv]
 environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
 required-environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+constraint-dependencies = [
+    # Keep Kokoro's English text processing on the tested Thinc major and number converter.
+    "thinc>=8.3.14,<9",
+    "num2words>=0.5.14",
+]
 
 [tool.uv.sources]
 torch = { index = "pytorch-cpu" }
