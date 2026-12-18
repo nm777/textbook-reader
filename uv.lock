@@ -17,6 +17,10 @@ constraints = [
     { name = "thinc", specifier = ">=8.3.14,<9" },
 ]
 
+[[manifest.dependency-metadata]]
+name = "docopt"
+version = "0.6.2"
+
 [[package]]
 name = "addict"
 version = "2.4.0"

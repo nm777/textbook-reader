@@ -47,3 +47,9 @@ torch = { index = "pytorch-cpu" }
 name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"
 explicit = true
+
+# docopt publishes only an sdist. Supply its metadata for lockfile resolution.
+[[tool.uv.dependency-metadata]]
+name = "docopt"
+version = "0.6.2"
+requires-dist = []
