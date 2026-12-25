@@ -140,7 +140,7 @@ wheels = [
 
 [[package]]
 name = "bce-python-sdk"
-version = "0.9.84"
+version = "0.9.87"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "crc32c", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
@@ -148,9 +148,9 @@ dependencies = [
     { name = "pycryptodome", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
     { name = "six", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/68/3f/c10c17f05ef61c6b0bb7cdb01d11399cb5d2143bc4eb023b50485a30c57e/bce_python_sdk-0.9.84.tar.gz", hash = "sha256:891d8ba9306aeb6be984bca8e81a59dfc794d8584a0b954f6baf067c9c70e226", size = 333682, upload-time = "2026-12-03T08:03:49.003Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2e/fc/8da0178751eda87e1853025fd9496c454cbf895c4238f169fd9f034ee151/bce_python_sdk-0.9.87.tar.gz", hash = "sha256:ce48612443b8ac83b741e4c8147c7ae1c91daa159e53c4476798bebf267f6adb", size = 355033, upload-time = "2026-12-18T11:39:42.047Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/fd/7ea9bf20b6fc76b9716d19cdc02ca6463497b995a0fb895a617548d1ddeb/bce_python_sdk-0.9.84-py3-none-any.whl", hash = "sha256:035f4def67ee4a4bd530c1a6737bdd5dc1d417281e23ce43e63036ca93b691f8", size = 453051, upload-time = "2026-12-03T08:03:46.824Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/ef/515b85518a21c6d4b1c917320170654b46a8b6c1474546d565233a40c6ee/bce_python_sdk-0.9.87-py3-none-any.whl", hash = "sha256:fa9103e49b6fe9e870b00fdfa8496c761acfd2552fb1dc8cc8def781abab01f9", size = 474972, upload-time = "2026-12-18T11:39:40.607Z" },
 ]
 
 [[package]]
@@ -388,7 +388,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.1"
+version = "0.168.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
@@ -399,18 +399,18 @@ dependencies = [
     { name = "typing-extensions", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
     { name = "typing-inspection", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/de/dd/09a609d780b34e6d4350036f00422574139c3f242bba8436affae96d3f87/fastapi-0.168.1.tar.gz", hash = "sha256:d1fb01eb0cd91bb28f9363dd7b5f836e51d38df9d03361fe936d968354cb3d28", size = 567140, upload-time = "2026-12-14T18:08:47.448Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/90/26e35edac22d795c259f9c54dc97c28a08b53ec03c35225bfc5426974341/fastapi-0.168.3.tar.gz", hash = "sha256:cf94ae7ed632d1aefcd67c57367eef87550e553be913298775648f731fcc6c02", size = 569014, upload-time = "2026-12-17T21:44:07.009Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f9/3a/6a75da06cb28e7e59588d6b856e5456b08a7cebf0e6009a7283b52e8e04d/fastapi-0.168.1-py3-none-any.whl", hash = "sha256:8d1c9698383b146ec270dbe27d117371d899e0976f703e2b4c404eadc0308e3e", size = 164335, upload-time = "2026-12-14T18:08:46.096Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/96/f77bb3a0a3fdaa6877bbe4cebf2b9792e495a267c3ded1483fe73f296b58/fastapi-0.168.3-py3-none-any.whl", hash = "sha256:8e53f25ff06f116f30b2478938bce798b8456b2c0ae0d3ef91939ae423226fcb", size = 165471, upload-time = "2026-12-17T21:44:05.508Z" },
 ]
 
 [[package]]
 name = "filelock"
-version = "4.6.1"
+version = "4.6.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/33/44/5d37914469482422d81588e1fa7b887f4ce7766bff6cae20fa3c954f306e/filelock-4.6.1.tar.gz", hash = "sha256:b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0", size = 771746, upload-time = "2026-12-15T00:35:53.187Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e1/5a/5bdcce1c2256e39a5d0c9e67f3bfaccdf86d951b418b2efc8736a2a700e0/filelock-4.6.2.tar.gz", hash = "sha256:0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a", size = 773826, upload-time = "2026-12-18T00:16:36.23Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl", hash = "sha256:0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091", size = 250431, upload-time = "2026-12-15T00:35:51.727Z" },
+    { url = "https://files.pythonhosted.org/packages/61/fe/ff61ca3deea39427f160258a1ab5219db9058893e3eca33f62c881d43614/filelock-4.6.2-py3-none-any.whl", hash = "sha256:115d34506566898db8d5ff1e2a09a7a5714442ba3e85c9865bd8fa77d7ce3a05", size = 250162, upload-time = "2026-12-18T00:16:34.519Z" },
 ]
 
 [[package]]
